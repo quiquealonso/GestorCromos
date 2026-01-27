@@ -1,0 +1,255 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.16.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>gestorcromos: Referencia del archivo CromoControl.java</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">gestorcromos
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.16.1 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Buscar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('_cromo_control_8java.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referencia del archivo CromoControl.java</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>import javafx.event.ActionEvent;</code><br />
+<code>import javafx.fxml.FXML;</code><br />
+<code>import javafx.scene.control.Button;</code><br />
+<code>import javafx.scene.control.Label;</code><br />
+<code>import javafx.scene.control.CheckBox;</code><br />
+<code>import javafx.scene.image.ImageView;</code><br />
+<code>import javafx.scene.image.Image;</code><br />
+<code>import javafx.scene.image.WritableImage;</code><br />
+<code>import javafx.scene.input.MouseEvent;</code><br />
+<code>import javafx.animation.PauseTransition;</code><br />
+<code>import javafx.util.Duration;</code><br />
+<code>import javafx.scene.image.PixelWriter;</code><br />
+<code>import javafx.scene.paint.Color;</code><br />
+<code>import javafx.scene.control.Tooltip;</code><br />
+<code>import javafx.scene.layout.Region;</code><br />
+<code>import javafx.application.Platform;</code><br />
+<code>import javafx.scene.control.Alert;</code><br />
+<code>import javafx.scene.control.Alert.AlertType;</code><br />
+<code>import javafx.scene.control.ButtonType;</code><br />
+<code>import javafx.scene.control.TextArea;</code><br />
+<code>import javafx.scene.Parent;</code><br />
+<code>import javafx.scene.Scene;</code><br />
+<code>import javafx.stage.Stage;</code><br />
+<code>import javafx.stage.Modality;</code><br />
+<code>import javafx.fxml.FXMLLoader;</code><br />
+<code>import application.model.Cromo;</code><br />
+<code>import application.model.Equipo;</code><br />
+<code>import java.io.File;</code><br />
+<code>import java.io.FileInputStream;</code><br />
+<code>import java.io.InputStream;</code><br />
+<code>import java.io.ByteArrayInputStream;</code><br />
+<code>import java.net.URL;</code><br />
+<code>import java.util.ArrayList;</code><br />
+<code>import java.util.Enumeration;</code><br />
+<code>import java.util.List;</code><br />
+<code>import java.io.PrintWriter;</code><br />
+<code>import java.io.StringWriter;</code><br />
+<code>import javafx.concurrent.Task;</code><br />
+<code>import java.util.Map;</code><br />
+<code>import java.util.concurrent.ConcurrentHashMap;</code><br />
+<code>import java.util.concurrent.Executors;</code><br />
+<code>import java.util.concurrent.ExecutorService;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependencias incluidas en CromoControl.java:</div>
+<div class="dyncontent">
+<div class="center"><img src="_cromo_control_8java__incl.png" border="0" usemap="#a_cromo_control_8java" loading="lazy" alt=""/></div>
+<map name="a_cromo_control_8java" id="a_cromo_control_8java">
+<area shape="rect" title=" " alt="" coords="4106,5,4237,32"/>
+<area shape="rect" title=" " alt="" coords="5,88,173,115"/>
+<area shape="poly" title=" " alt="" coords="4103,20,3345,27,2115,36,899,54,449,67,289,75,184,83,155,87,154,82,183,77,289,69,448,62,899,49,2114,31,3345,21,4109,20"/>
+<area shape="rect" title=" " alt="" coords="196,88,320,115"/>
+<area shape="poly" title=" " alt="" coords="4103,20,3370,24,2186,32,1571,40,1018,50,586,64,433,73,332,83,313,86,312,81,331,77,433,68,586,59,1018,45,1571,34,2186,27,3370,19,4109,20"/>
+<area shape="rect" title=" " alt="" coords="344,88,524,115"/>
+<area shape="poly" title=" " alt="" coords="4103,21,2287,39,1185,57,777,69,537,83,505,87,504,82,537,77,777,64,1185,52,2287,34,4109,20"/>
+<area shape="rect" title=" " alt="" coords="549,88,722,115"/>
+<area shape="poly" title=" " alt="" coords="4103,21,2383,40,1345,58,961,69,735,83,704,87,703,82,734,77,960,64,1345,52,2383,34,4109,20"/>
+<area shape="rect" title=" " alt="" coords="746,88,949,115"/>
+<area shape="poly" title=" " alt="" coords="4103,20,3537,23,2625,29,2134,36,1668,47,1265,62,963,83,925,88,925,82,962,77,1265,57,1668,42,2134,31,2625,24,3537,18,4109,20"/>
+<area shape="rect" title=" " alt="" coords="974,88,1177,115"/>
+<area shape="poly" title=" " alt="" coords="4103,20,3572,24,2727,31,2273,38,1843,49,1470,64,1191,83,1153,88,1153,82,1190,77,1470,58,1842,44,2273,33,2727,26,3572,19,4109,20"/>
+<area shape="rect" title=" " alt="" coords="1202,88,1376,115"/>
+<area shape="poly" title=" " alt="" coords="4103,20,3604,23,2816,29,2393,36,1994,47,1648,62,1388,83,1358,87,1357,82,1387,77,1648,57,1993,42,2393,31,2816,24,3604,18,4109,20"/>
+<area shape="rect" title=" " alt="" coords="1400,80,1586,123"/>
+<area shape="poly" title=" " alt="" coords="4103,20,3643,25,2924,32,2169,50,1848,64,1601,82,1601,77,1848,59,2169,45,2924,27,3643,19,4109,20"/>
+<area shape="rect" title=" " alt="" coords="1609,80,1780,123"/>
+<area shape="poly" title=" " alt="" coords="4103,20,3675,25,3012,33,2318,51,2023,65,1795,83,1795,77,2022,59,2318,45,3012,28,3675,20,4109,20"/>
+<area shape="rect" title=" " alt="" coords="1803,88,2018,115"/>
+<area shape="poly" title=" " alt="" coords="4103,21,3708,28,3107,39,2486,57,2226,69,2029,83,1991,88,1990,82,2029,77,2225,63,2486,51,3107,33,3708,23,4109,21"/>
+<area shape="rect" title=" " alt="" coords="2041,88,2172,115"/>
+<area shape="poly" title=" " alt="" coords="4104,20,3734,25,3177,32,2882,40,2604,50,2364,64,2184,83,2163,86,2163,81,2183,77,2364,59,2604,45,2882,34,3177,27,3733,19,4109,20"/>
+<area shape="rect" title=" " alt="" coords="2196,80,2363,123"/>
+<area shape="poly" title=" " alt="" coords="4103,21,3772,28,3278,38,2767,56,2549,68,2379,83,2379,77,2548,63,2767,51,3278,33,3772,23,4109,21"/>
+<area shape="rect" title=" " alt="" coords="2388,88,2550,115"/>
+<area shape="poly" title=" " alt="" coords="4103,21,3351,40,2896,58,2706,69,2563,83,2535,87,2534,82,2562,77,2706,64,2896,53,3350,35,4109,21"/>
+<area shape="rect" title=" " alt="" coords="2575,88,2755,115"/>
+<area shape="poly" title=" " alt="" coords="4103,19,3884,22,3554,29,3165,47,2964,63,2768,83,2737,87,2736,82,2767,77,2964,57,3165,42,3554,24,3884,17,4109,19"/>
+<area shape="rect" title=" " alt="" coords="2779,88,2959,115"/>
+<area shape="poly" title=" " alt="" coords="4104,20,3913,25,3632,33,3304,51,3136,65,2971,83,2940,87,2940,82,2970,77,3135,60,3304,46,3632,28,3913,19,4109,20"/>
+<area shape="rect" title=" " alt="" coords="2983,88,3158,115"/>
+<area shape="poly" title=" " alt="" coords="4104,21,3942,27,3709,37,3441,54,3169,83,3141,87,3140,82,3169,77,3441,49,3709,31,3941,22,4109,21"/>
+<area shape="rect" title=" " alt="" coords="3182,88,3351,115"/>
+<area shape="poly" title=" " alt="" coords="4109,22,3786,41,3576,58,3364,83,3337,87,3336,82,3363,77,3576,53,3786,36,4103,22"/>
+<area shape="rect" title=" " alt="" coords="3376,80,3549,123"/>
+<area shape="poly" title=" " alt="" coords="4109,24,3871,46,3720,62,3564,82,3564,77,3720,57,3871,41,4103,24"/>
+<area shape="rect" title=" " alt="" coords="3573,88,3781,115"/>
+<area shape="poly" title=" " alt="" coords="4109,30,3793,83,3765,87,3764,82,3793,77,4103,30"/>
+<area shape="rect" title=" " alt="" coords="3805,88,4000,115"/>
+<area shape="poly" title=" " alt="" coords="4132,32,3959,86,3959,81,4127,33"/>
+<area shape="rect" title=" " alt="" coords="4023,88,4160,115"/>
+<area shape="poly" title=" " alt="" coords="4162,31,4116,80,4113,75,4157,34"/>
+<area shape="rect" title=" " alt="" coords="4185,88,4321,115"/>
+<area shape="poly" title=" " alt="" coords="4185,30,4232,78,4227,76,4183,35"/>
+<area shape="rect" title=" " alt="" coords="4345,88,4476,115"/>
+<area shape="poly" title=" " alt="" coords="4209,30,4361,83,4356,82,4209,35"/>
+<area shape="rect" title=" " alt="" coords="4499,88,4644,115"/>
+<area shape="poly" title=" " alt="" coords="4237,29,4488,77,4508,84,4503,84,4487,83,4237,34"/>
+<area shape="rect" title=" " alt="" coords="4669,88,4832,115"/>
+<area shape="poly" title=" " alt="" coords="4238,24,4427,45,4657,77,4683,85,4678,84,4657,83,4426,50,4237,29"/>
+<area shape="rect" title=" " alt="" coords="4856,88,5021,115"/>
+<area shape="poly" title=" " alt="" coords="4237,21,4503,39,4673,55,4844,77,4872,85,4867,84,4843,83,4672,61,4503,44,4237,26"/>
+<area shape="rect" title=" " alt="" coords="5044,88,5211,115"/>
+<area shape="poly" title=" " alt="" coords="4237,19,4579,34,4805,51,5033,77,5062,85,5057,84,5033,83,4804,57,4579,39,4237,24"/>
+<area shape="rect" title=" " alt="" coords="5235,88,5319,115"/>
+<area shape="poly" title=" " alt="" coords="4237,19,4449,24,4734,35,5017,52,5134,64,5223,77,5236,83,5230,82,5222,83,5133,69,5016,58,4733,40,4449,29,4237,24"/>
+<area shape="rect" title=" " alt="" coords="5343,88,5499,115"/>
+<area shape="poly" title=" " alt="" coords="4237,17,4425,18,4696,26,5011,44,5173,58,5332,77,5359,84,5354,84,5331,83,5173,64,5011,49,4696,31,4425,24,4237,22"/>
+<area shape="rect" title=" " alt="" coords="5523,88,5658,115"/>
+<area shape="poly" title=" " alt="" coords="4237,19,4868,36,5239,53,5394,65,5511,77,5535,84,5529,84,5510,83,5393,70,5239,59,4867,41,4237,24"/>
+<area shape="rect" title=" " alt="" coords="5682,88,5874,115"/>
+<area shape="poly" title=" " alt="" coords="4237,17,4472,17,4825,24,5242,42,5458,57,5669,77,5706,85,5700,85,5669,83,5458,62,5242,47,4825,29,4472,22,4237,22"/>
+<area shape="rect" title=" " alt="" coords="5898,88,5997,115"/>
+<area shape="poly" title=" " alt="" coords="4237,17,4564,18,5042,26,5294,33,5530,44,5733,58,5887,77,5903,83,5898,83,5886,83,5733,64,5530,49,5293,38,5042,31,4564,24,4237,23"/>
+<area shape="rect" title=" " alt="" coords="6021,88,6144,115"/>
+<area shape="poly" title=" " alt="" coords="4237,17,4585,20,5098,28,5624,46,5844,60,6009,77,6031,84,6025,83,6009,83,5843,65,5624,51,5098,33,4585,25,4237,23"/>
+<area shape="rect" title=" " alt="" coords="6168,88,6311,115"/>
+<area shape="poly" title=" " alt="" coords="4237,18,4610,20,5165,29,5736,47,5976,60,6156,77,6182,84,6177,84,6155,83,5975,66,5736,52,5165,34,4610,26,4237,23"/>
+<area shape="rect" title=" " alt="" coords="6335,88,6427,115"/>
+<area shape="poly" title=" " alt="" coords="4237,18,4677,23,5329,35,5957,52,6188,64,6324,77,6339,83,6333,83,6323,83,6188,69,5957,58,5329,40,4677,29,4237,23"/>
+<area shape="rect" title=" " alt="" coords="6451,88,6575,115"/>
+<area shape="poly" title=" " alt="" coords="4237,17,4656,17,5294,23,5634,30,5954,41,6231,56,6439,77,6460,84,6455,83,6438,83,6230,62,5954,46,5634,35,5294,28,4656,22,4237,22"/>
+<area shape="rect" title=" " alt="" coords="6599,88,6731,115"/>
+<area shape="poly" title=" " alt="" coords="4237,17,4680,16,5362,22,5725,29,6069,40,6365,56,6588,77,6611,84,6606,84,6587,83,6365,61,6068,45,5725,34,5362,27,4680,22,4237,22"/>
+<area shape="rect" title=" " alt="" coords="6755,88,6908,115"/>
+<area shape="poly" title=" " alt="" coords="4237,17,4705,17,5431,24,5820,31,6187,42,6504,57,6743,77,6771,84,6766,84,6742,83,6504,62,6187,47,5820,36,5431,29,4705,23,4237,22"/>
+<area shape="rect" title=" " alt="" coords="6932,88,7027,115"/>
+<area shape="poly" title=" " alt="" coords="4237,18,4784,21,5624,30,6442,48,6744,61,6851,69,6921,77,6937,83,6931,83,6921,83,6850,74,6744,66,6442,53,5624,35,4784,26,4237,23"/>
+<area shape="rect" title=" " alt="" coords="7052,80,7251,123"/>
+<area shape="poly" title=" " alt="" coords="4237,17,4747,19,5552,26,5986,34,6399,44,6760,58,7039,80,7034,80,6760,64,6399,49,5986,39,5551,31,4747,24,4237,23"/>
+<area shape="rect" title=" " alt="" coords="7276,88,7470,115"/>
+<area shape="poly" title=" " alt="" coords="4237,17,4788,18,5666,24,6138,31,6586,42,6973,57,7264,77,7301,85,7296,85,7263,83,6972,62,6585,47,6138,36,5666,29,4788,23,4237,22"/>
+<area shape="rect" title=" " alt="" coords="7494,80,7681,123"/>
+<area shape="poly" title=" " alt="" coords="4237,17,4817,16,5750,21,6256,28,6738,39,7158,55,7481,80,7476,80,7157,60,6737,44,6256,33,5750,26,4817,21,4237,22"/>
+</map>
+</div>
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Clases</h2></td></tr>
+<tr class="memitem:application_2Econtroller_2ECromoControl" id="r_application_2Econtroller_2ECromoControl"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classapplication_1_1controller_1_1_cromo_control.html">application.controller.CromoControl</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Paquetes</h2></td></tr>
+<tr class="memitem:application_2Econtroller" id="r_application_2Econtroller"><td class="memItemLeft">package &#160;</td><td class="memItemRight"><a class="el" href="namespaceapplication_1_1controller.html">application.controller</a></td></tr>
+</table>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_68267d1309a1af8e8297ef4c3efbcdba.html">src</a></li><li class="navelem"><a href="dir_844f6ab5c2ae79211596f3dcdd81adb7.html">application</a></li><li class="navelem"><a href="dir_8c4d888c39a52d1c09e068a20b94e37b.html">controller</a></li><li class="navelem"><a href="_cromo_control_8java.html">CromoControl.java</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.16.1 </li>
+  </ul>
+</div>
+</body>
+</html>

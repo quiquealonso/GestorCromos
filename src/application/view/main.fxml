@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+  Copyright (c) 2015, 2019, Gluon and/or its affiliates.
+  All rights reserved. Use is subject to license terms.
+-->
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Accordion?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.CustomMenuItem?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.control.ProgressIndicator?>
+<?import javafx.scene.control.RadioMenuItem?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.TitledPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane prefHeight="600.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.controller.MainControl">
+  <top>
+    <VBox fx:id="topBox">
+      <children>
+        <MenuBar fx:id="menuBar">
+          <menus>
+            <!-- File and Edit menus removed as requested -->
+
+            <Menu mnemonicParsing="false" text="View">
+              <items>
+                <MenuItem fx:id="ampliarPantallaItem" onAction="#maximizeWindow" text="Ampliar Pantalla" />
+                <MenuItem fx:id="minimizarPantallaItem" onAction="#restoreWindow" text="Minimizar Pantalla" />
+                <Menu text="Theme">
+                  <items>
+                    <RadioMenuItem fx:id="themeLight" onAction="#setTemaClaro" selected="true" text="Light" />
+                    <RadioMenuItem fx:id="themeDark" onAction="#setTemaOscuro" text="Dark" />
+                    <RadioMenuItem fx:id="themeDracula" onAction="#setTemaDracula" text="Dracula" />
+                  </items>
+                </Menu>
+              </items>
+            </Menu>
+
+            <Menu mnemonicParsing="false" text="Estadisticas">
+              <items>
+                <CustomMenuItem fx:id="estadisticaAnualItem">
+                  <content>
+                    <Label fx:id="lblEstadisticaAnualItem" text="Estadistica Anual" />
+                  </content>
+                </CustomMenuItem>
+                <MenuItem fx:id="estadisticaTotal" onAction="#abrirEstadisticaTotal" text="Estadistica Total" />
+              </items>
+            </Menu>
+
+            <Menu mnemonicParsing="false" text="Help">
+              <items>
+                <MenuItem fx:id="menuAbout" text="About" />
+              </items>
+            </Menu>
+          </menus>
+        </MenuBar>
+        <!-- top area: menu and small status area -->
+        <AnchorPane prefHeight="33.0" prefWidth="817.0">
+          <children>
+            <Label fx:id="lblColeccion" layoutX="421.0" layoutY="-4.0" prefHeight="37.0" prefWidth="185.0" style="-fx-font-size: 16px; -fx-padding: 6 0 6 6;" text="COLECCION" textAlignment="CENTER">
+               <font>
+                  <Font size="23.0" />
+               </font>
+            </Label>
+            <ComboBox fx:id="comboEquipo" prefHeight="32.0" prefWidth="150.0" promptText="Filtrar por equipo" visible="false" />
+          </children>
+        </AnchorPane>
+      </children>
+    </VBox>
+  </top>
+
+  <center>
+    <StackPane>
+      <children>
+        <SplitPane fx:id="mainSplit" dividerPositions="0.22828507795100222" focusTraversable="true">
+          <items>
+            <!-- Left pane: fixed width so it does not grow/shrink when window resizes -->
+            <AnchorPane maxWidth="220.0" minWidth="220.0" prefWidth="220.0" SplitPane.resizableWithParent="false">
+              <children>
+                <Accordion prefHeight="452.0" prefWidth="202.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                  <panes>
+                    <TitledPane id="2025" fx:id="dosveinticinco" prefHeight="237.0" prefWidth="202.0" text="2025">
+                      <content>
+                        <AnchorPane>
+                          <children>
+                            <Label id="especial25" fx:id="especial25" layoutX="-10.0" layoutY="20.0" prefHeight="30.0" prefWidth="111.0" text="•Especiales">
+                              <font><Font size="20.0" /></font>
+                            </Label>
+                            <Label id="normal25" fx:id="normal25" layoutX="-10.0" layoutY="-10.0" prefHeight="30.0" prefWidth="104.0" text="•Normales">
+                              <font><Font size="20.0" /></font>
+                            </Label>
+                            <Label id="entrenador25" fx:id="entrenador25" layoutX="-10.0" layoutY="50.0" text="•Entrenadores">
+                              <font><Font size="20.0" /></font>
+                            </Label>
+                            <Label id="bdo25" fx:id="bdo25" layoutX="-10.0" layoutY="80.0" text="•Balon de Oro">
+                              <font><Font size="20.0" /></font>
+                            </Label>
+                            <Label id="favorito25" fx:id="favoritos25" layoutX="-10.0" layoutY="110.0" text="•Favoritos">
+                              <font><Font size="20.0" /></font>
+                            </Label>
+                          </children>
+                        </AnchorPane>
+                      </content>
+                    </TitledPane>
+
+                    <TitledPane id="2024" fx:id="dosveinticuatro" text="2024">
+                      <content>
+                        <AnchorPane>
+                          <children>
+                            <Label id="normal24" fx:id="normal24" layoutX="-10.0" layoutY="-10.0" prefHeight="30.0" prefWidth="104.0" text="•Normales"><font><Font size="20.0" /></font></Label>
+                            <Label id="especial24" fx:id="especial24" layoutX="-10.0" layoutY="20.0" prefHeight="30.0" prefWidth="111.0" text="•Especiales"><font><Font size="20.0" /></font></Label>
+                            <Label id="entrenador24" fx:id="entrenador24" layoutX="-10.0" layoutY="50.0" text="•Entrenadores"><font><Font size="20.0" /></font></Label>
+                            <Label id="bdo24" fx:id="bdo24" layoutX="-10.0" layoutY="80.0" text="•Balon de Oro"><font><Font size="20.0" /></font></Label>
+                            <Label id="favorito24" fx:id="favorito24" layoutX="-10.0" layoutY="110.0" text="•Favoritos"><font><Font size="20.0" /></font></Label>
+                          </children>
+                        </AnchorPane>
+                      </content>
+                    </TitledPane>
+
+                    <TitledPane id="2023" fx:id="dosveintitres" text="2023">
+                      <content>
+                        <AnchorPane>
+                          <children>
+                            <Label id="normal23" fx:id="normal23" layoutX="-10.0" layoutY="-10.0" prefHeight="30.0" prefWidth="104.0" text="•Normales"><font><Font size="20.0" /></font></Label>
+                            <Label id="especial23" fx:id="especial23" layoutX="-10.0" layoutY="20.0" prefHeight="30.0" prefWidth="111.0" text="•Especiales"><font><Font size="20.0" /></font></Label>
+                            <Label id="entrenador23" fx:id="entrenador23" layoutX="-10.0" layoutY="50.0" text="•Entrenadores"><font><Font size="20.0" /></font></Label>
+                            <Label id="bdo23" fx:id="bdo23" layoutX="-10.0" layoutY="80.0" text="•Balon de Oro"><font><Font size="20.0" /></font></Label>
+                            <Label id="favorito23" fx:id="favorito23" layoutX="-10.0" layoutY="110.0" text="•Favoritos"><font><Font size="20.0" /></font></Label>
+                          </children>
+                        </AnchorPane>
+                      </content>
+                    </TitledPane>
+
+                    <TitledPane id="2022" fx:id="dosveintidos" text="2022">
+                      <content>
+                        <AnchorPane>
+                          <children>
+                            <Label id="normal22" fx:id="normal22" layoutX="-10.0" layoutY="-10.0" prefHeight="30.0" prefWidth="104.0" text="•Normales"><font><Font size="20.0" /></font></Label>
+                            <Label id="especial22" fx:id="especial22" layoutX="-10.0" layoutY="20.0" prefHeight="30.0" prefWidth="111.0" text="•Especiales"><font><Font size="20.0" /></font></Label>
+                            <Label id="entrenador22" fx:id="entrenador22" layoutX="-10.0" layoutY="50.0" text="•Entrenadores"><font><Font size="20.0" /></font></Label>
+                            <Label id="bdo22" fx:id="bdo22" layoutX="-10.0" layoutY="80.0" text="•Balon de Oro"><font><Font size="20.0" /></font></Label>
+                            <Label id="favorito22" fx:id="favorito22" layoutX="-10.0" layoutY="110.0" text="•Favoritos"><font><Font size="20.0" /></font></Label>
+                          </children>
+                        </AnchorPane>
+                      </content>
+                    </TitledPane>
+
+                    <TitledPane id="2021" fx:id="dosventiuno" layoutX="-10.0" layoutY="110.0" text="2021">
+                      <content>
+                        <AnchorPane>
+                          <children>
+                            <Label id="normal21" fx:id="normal21" layoutX="-10.0" layoutY="-10.0" prefHeight="30.0" prefWidth="104.0" text="•Normales"><font><Font size="20.0" /></font></Label>
+                            <Label id="especial21" fx:id="especial21" layoutX="-10.0" layoutY="20.0" prefHeight="30.0" prefWidth="111.0" text="•Especiales"><font><Font size="20.0" /></font></Label>
+                            <Label id="entrenador21" fx:id="entrenador21" layoutX="-10.0" layoutY="50.0" text="•Entrenadores"><font><Font size="20.0" /></font></Label>
+                            <Label id="bdo21" fx:id="bdo21" layoutX="-10.0" layoutY="80.0" text="•Balon de Oro"><font><Font size="20.0" /></font></Label>
+                            <Label id="favorito21" fx:id="favorito21" layoutX="-10.0" layoutY="110.0" text="•Favoritos"><font><Font size="20.0" /></font></Label>
+                          </children>
+                        </AnchorPane>
+                      </content>
+                    </TitledPane>
+
+                    <TitledPane id="2020" fx:id="dosveinte" text="2020">
+                      <content>
+                        <AnchorPane>
+                          <children>
+                            <Label id="normal20" fx:id="normal20" layoutX="-10.0" layoutY="-10.0" prefHeight="30.0" prefWidth="104.0" text="•Normales"><font><Font size="20.0" /></font></Label>
+                            <Label id="especial20" fx:id="especial20" layoutX="-10.0" layoutY="20.0" prefHeight="30.0" prefWidth="111.0" text="•Especiales"><font><Font size="20.0" /></font></Label>
+                            <Label id="entrenador20" fx:id="entrenador20" layoutX="-10.0" layoutY="50.0" text="•Entrenadores"><font><Font size="20.0" /></font></Label>
+                            <Label id="bdo20" fx:id="bdo20" layoutX="-10.0" layoutY="80.0" text="•Balon de Oro"><font><Font size="20.0" /></font></Label>
+                            <Label id="favoritos20" fx:id="favorito20" layoutX="-10.0" layoutY="110.0" text="•Favoritos"><font><Font size="20.0" /></font></Label>
+                          </children>
+                        </AnchorPane>
+                      </content>
+                    </TitledPane>
+
+                  </panes>
+                </Accordion>
+              </children>
+            </AnchorPane>
+
+            <ScrollPane fx:id="scrollPane" fitToHeight="true" fitToWidth="true" VBox.vgrow="ALWAYS">
+              <content>
+                <!-- Place FlowPane directly as content so ScrollPane measures its preferred height correctly -->
+                <FlowPane fx:id="Content" hgap="10.0" prefWrapLength="700.0" vgap="10.0" />
+              </content>
+            </ScrollPane>
+          </items>
+        </SplitPane>
+
+        <!-- Center overlay with welcome message -->
+        <AnchorPane mouseTransparent="true">
+          <children>
+            <VBox alignment="CENTER" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+              <children>
+                <Label fx:id="lblBienvenida" style="-fx-font-size:18px; -fx-font-weight:700; -fx-text-fill:#111; -fx-background-color: linear-gradient(#ffffff, #f8f8f8); -fx-padding:18 22 18 22; -fx-background-radius:12; -fx-border-radius:12; -fx-border-color: rgba(0,0,0,0.07); -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.18), 12, 0.0, 0, 6);" text="" translateX="20.0" translateY="-20.0" />
+              </children>
+            </VBox>
+            <!-- Centered spinner shown while loading collections or rendering -->
+            <ProgressIndicator fx:id="spinner" prefHeight="64.0" prefWidth="64.0" visible="false" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0" />
+          </children>
+        </AnchorPane>
+      </children>
+    </StackPane>
+  </center>
+
+  <bottom>
+    <HBox id="HBox" fx:id="footerBox" alignment="CENTER_LEFT" spacing="5.0">
+      <children>
+        <Label maxHeight="1.7976931348623157E308" maxWidth="-1.0" HBox.hgrow="NEVER">
+          <font><Font size="11.0" fx:id="x3" /></font>
+          <textFill><Color red="0.625" green="0.625" blue="0.625" fx:id="x4" /></textFill>
+        </Label>
+        <ProgressBar fx:id="progressBar" maxWidth="Infinity" prefHeight="18.0" prefWidth="679.0" progress="0.0" visible="false" HBox.hgrow="ALWAYS" />
+        <Label fx:id="progressLabel" prefHeight="17.0" prefWidth="165.0" text="" HBox.hgrow="NEVER" />
+      </children>
+      <padding>
+        <Insets bottom="3.0" left="3.0" right="3.0" top="3.0" />
+      </padding>
+    </HBox>
+  </bottom>
+
+</BorderPane>

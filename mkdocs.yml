@@ -1,0 +1,87 @@
+site_name: Gestor de Cromos Panini
+site_url: https://quiquealonso.github.io/Gestor-Cromos/
+repo_url: https://github.com/quiquealonso/Gestor-Cromos
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: es
+  logo: assets/logo.png  
+  favicon: assets/favicon.png
+  palette:
+    - scheme: default
+      primary: red       
+      accent: red
+      toggle:
+        icon: material/brightness-7
+        name: Modo oscuro
+    - scheme: slate
+      primary: red
+      accent: red
+      toggle:
+        icon: material/brightness-4
+        name: Modo claro
+  features:
+    - navigation.tabs
+    - content.code.annotate
+    - content.tabs.link
+    - search.highlight
+    - search.suggest
+    - navigation.top
+    - content.code.copy
+
+markdown_extensions:
+  - attr_list
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - footnotes
+  - pymdownx.inlinehilite
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.tasklist:
+      custom_checkbox: true  
+      clickable_checkbox: false
+
+nav:
+  - Inicio: index.md
+  - Guía de uso: uso.md
+  - Ejemplos: ejemplos.md
+  - Diagramas: diagramas.md
+  - Estadísticas: estadistica.md
+  - Instalación: instalacion.md
+  - FAQ: faq.md
+  - Capturas: capturas.md
+
+plugins:
+    - search
+    - glightbox
+    - git-revision-date-localized:
+      fallback_to_build_date: true
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/quiquealonso/GestorCromos
+    - icon: fontawesome/brands/twitter
+      link: https://twitter.com/
+
+# Asegúrate de que los archivos logo.png y favicon.png existen en docs/assets/
+# Si no existen, elimina o corrige las rutas en theme.logo y theme.favicon
+
+# Para GitHub Pages:
+# 1. En el repo, configura Pages para servir desde la rama gh-pages y la raíz (root)
+# 2. No cambies site_dir a docs/ ni a otra carpeta
+# 3. No uses theme.custom_dir salvo que tengas overrides
+
+# Si usas diagramas Mermaid, asegúrate de tener la extensión pymdownx.superfences y el bloque custom_fences como está arriba

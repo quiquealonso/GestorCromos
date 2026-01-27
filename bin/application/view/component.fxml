@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.text.Font?>
+
+<!-- Wrap the existing BorderPane inside a StackPane so we can place the 
+	cromo ImageView behind all controls -->
+
+<StackPane maxWidth="320.0" minWidth="320.0" prefWidth="320.0"
+	xmlns="http://javafx.com/javafx/24.0.1"
+	xmlns:fx="http://javafx.com/fxml/1"
+	fx:controller="application.controller.CromoControl">
+	<!-- Background image covering the component, semi-transparent -->
+	<children>
+		<ImageView fx:id="imagenCromo" fitHeight="420.0"
+			fitWidth="320.0" mouseTransparent="true" opacity="0.3"
+			pickOnBounds="true" preserveRatio="true" />
+
+		<BorderPane fx:id="rootPane" maxHeight="420.0"
+			maxWidth="320.0" minHeight="340.0" minWidth="320.0"
+			prefHeight="420.0" prefWidth="320.0"
+			style="-fx-border-color: linear-gradient(#a0a0a0,#4a4a4a); -fx-border-width: 2; -fx-border-radius: 8; -fx-background-radius: 8; -fx-padding: 6; -fx-background-color: transparent; -fx-effect: none;"
+			styleClass="cromo-tile">
+			<top>
+				<AnchorPane prefHeight="43.0" prefWidth="309.0"
+					BorderPane.alignment="CENTER">
+					<children>
+						<Label id="nombreJugaor" fx:id="jugador" prefHeight="30.0"
+							prefWidth="145.0" text="NOMBRE" AnchorPane.leftAnchor="14.0"
+							AnchorPane.topAnchor="10.0">
+							<font>
+								<Font size="20.0" />
+							</font>
+						</Label>
+						<ImageView fx:id="equipoImg" fitHeight="40.0"
+							fitWidth="73.0" layoutX="203.0" layoutY="5.0" pickOnBounds="true"
+							preserveRatio="true" AnchorPane.rightAnchor="28.0"
+							AnchorPane.topAnchor="5.0" />
+						<Label id="equipoJugador" fx:id="equipo" layoutX="144.0"
+							layoutY="10.0" text="EQUIPO" AnchorPane.leftAnchor="144.0"
+							AnchorPane.topAnchor="10.0">
+							<font>
+								<Font size="20.0" />
+							</font>
+						</Label>
+					</children>
+				</AnchorPane>
+			</top>
+			<right>
+				<AnchorPane prefHeight="389.0" prefWidth="142.0"
+					BorderPane.alignment="CENTER">
+					<children>
+						<Button mnemonicParsing="false"
+							onAction="#darVueltaDerecha" text="-&gt;"
+							AnchorPane.rightAnchor="10.0" AnchorPane.topAnchor="174.0" />
+						<ImageView fx:id="favorito" fitHeight="26.0"
+							fitWidth="34.0" layoutX="100.0" layoutY="14.0"
+							onMouseClicked="#agregarQuitarFavorito" pickOnBounds="true"
+							preserveRatio="true" AnchorPane.rightAnchor="8.0"
+							AnchorPane.topAnchor="14.0" />
+					</children>
+				</AnchorPane>
+			</right>
+			<bottom>
+				<AnchorPane prefHeight="36.0" prefWidth="320.0"
+					BorderPane.alignment="CENTER">
+					<children>
+						<Button id="precio" fx:id="precio" layoutY="2.0"
+							mnemonicParsing="false" onAction="#abrirPrecio" text="PVP"
+							AnchorPane.leftAnchor="0.0" AnchorPane.topAnchor="2.0" />
+						<Button id="estadistica" fx:id="estadistica" layoutX="96.0"
+							layoutY="2.0" mnemonicParsing="false"
+							onAction="#abrirEstadistica" text="Estadistica"
+							AnchorPane.leftAnchor="96.0" AnchorPane.topAnchor="2.0" />
+						<CheckBox fx:id="checkLoTengo" layoutX="188.0"
+							layoutY="1.0" mnemonicParsing="false" onAction="#loTengo"
+							prefHeight="27.0" prefWidth="110.0" text="Lo Tengo"
+							AnchorPane.rightAnchor="6.0" AnchorPane.topAnchor="1.0">
+							<font>
+								<Font size="18.0" />
+							</font>
+						</CheckBox>
+					</children>
+				</AnchorPane>
+			</bottom>
+		</BorderPane>
+	</children>
+</StackPane>

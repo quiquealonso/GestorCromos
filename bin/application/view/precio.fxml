@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+<VBox xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="application.controller.PrecioControl" spacing="8" alignment="CENTER" prefWidth="320" prefHeight="180">
+    <padding>
+        <Insets top="12" right="12" bottom="12" left="12" />
+    </padding>
+
+    <!-- Name and price will be set programmatically -->
+    <Label fx:id="lblNombre" text="Nombre del cromo" style="-fx-font-size:16px; -fx-font-weight:bold;" />
+    <Label fx:id="lblPrecio" text="PVP 0.00€" style="-fx-font-size:14px;" />
+
+    <!-- Static texts included in the FXML (user wanted the texts that are set in the file) -->
+    <Label fx:id="texto1" text="Precio recomendado por el vendedor" wrapText="true" />
+    <Label fx:id="texto2" text="Oferta válida durante tiempo limitado" wrapText="true" />
+
+</VBox>

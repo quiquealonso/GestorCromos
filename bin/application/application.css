@@ -1,0 +1,13 @@
+/* JavaFX CSS - Leave this comment until you have at least create one rule which uses -fx-Property */
+
+/* small label under bars showing percentage */
+.bar-percentage-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #111111; /* explicit dark text for visibility */
+    -fx-background-color: rgba(255,255,255,0.85); /* light semi-transparent background */
+    -fx-background-radius: 4;
+    -fx-padding: 2 6 2 6;
+    -fx-border-color: rgba(0,0,0,0.08);
+    -fx-border-radius: 4;
+    -fx-effect: dropshadow(two-pass-box, rgba(0,0,0,0.12), 2, 0.0, 0, 1);
+}

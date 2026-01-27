@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.Label?>
+
+<VBox xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="application.controller.EstadisticaTotalControl" spacing="6">
+    <children>
+        <!-- Chart fills the available space in the tab -->
+        <StackPane VBox.vgrow="ALWAYS">
+            <children>
+                <BarChart fx:id="chart" maxHeight="Infinity">
+                    <xAxis>
+                        <CategoryAxis fx:id="xAxis" side="BOTTOM" />
+                    </xAxis>
+                    <yAxis>
+                        <NumberAxis fx:id="yAxis" side="LEFT" />
+                    </yAxis>
+                </BarChart>
+                <!-- overlay pane for in-chart percentage labels if needed -->
+                <Pane fx:id="labelsPane" pickOnBounds="false" mouseTransparent="true" style="-fx-border-color: rgba(0,128,0,0.5); -fx-border-width:1; -fx-background-color: transparent;" />
+            </children>
+        </StackPane>
+
+        <!-- fixed-height area below the chart to host percentage labels -->
+        <HBox fx:id="bottomLabels" spacing="12" alignment="CENTER" prefHeight="40.0" minHeight="40.0" />
+    </children>
+</VBox>

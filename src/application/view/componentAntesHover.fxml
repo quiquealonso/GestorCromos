@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+
+<BorderPane fx:id="rootPane" maxWidth="320.0" minWidth="320.0" prefWidth="320.0" style="-fx-border-color: #000000; -fx-border-width: 2;  -fx-padding: 2 1 2 1; -fx-background-color: transparent; -fx-effect: none;" styleClass="cromo-tile" xmlns="http://javafx.com/javafx/21.0.8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.controller.CromoControlHover">
+   <center>
+      <!-- Only the image is shown in the lightweight tile. Keep image fitWidth and preserve ratio.
+           Use 1px extra padding top and bottom (padding 7 instead of previous 6) so the component
+           is 1px taller above and 1px taller below the card. Avoid hard-coded heights so layout
+           adapts to actual image size. -->
+      <ImageView fx:id="imagenCromo" fitWidth="320.0" pickOnBounds="true" preserveRatio="true" BorderPane.alignment="CENTER" />
+   </center>
+</BorderPane>
