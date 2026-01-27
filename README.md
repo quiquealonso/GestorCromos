@@ -11,7 +11,7 @@
 
 ### :earth_americas: Enlace a la documentación
 Puedes consultar la guía de usuario completa aquí:
-[**Documentación en GitHub Pages**](https://quiquealonso.github.io/gestorcromos/)
+[**Documentación en GitHub Pages**](https://quiquealonso.github.io/GestorCromos/)
 
 **Documentación adicional del proyecto:**
 - [**Documentación JavaDoc**](doc/index.html) - Documentación técnica de las clases Java
