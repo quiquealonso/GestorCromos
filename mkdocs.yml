@@ -64,9 +64,9 @@ nav:
   - Capturas: capturas.md
 
 plugins:
-    - search
-    - glightbox
-    - git-revision-date-localized:
+  - search
+  - glightbox
+  - git-revision-date-localized:
       fallback_to_build_date: true
 
 extra:
