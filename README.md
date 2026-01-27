@@ -13,6 +13,10 @@
 Puedes consultar la guía de usuario completa aquí:
 [**Documentación en GitHub Pages**](https://quiquealonso.github.io/gestorcromos/)
 
+**Documentación adicional del proyecto:**
+- [**Documentación JavaDoc**](doc/index.html) - Documentación técnica de las clases Java
+- [**Documentación Doxygen**](docs/html/index.html) - Documentación técnica generada con Doxygen
+
 ---
 **Autor:** Quique Alonso Puig  
 **Curso:** 2º Desarrollo de Aplicaciones Multiplataforma (DAM)
