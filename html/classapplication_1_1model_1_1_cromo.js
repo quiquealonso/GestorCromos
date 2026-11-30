@@ -1,0 +1,25 @@
+var classapplication_1_1model_1_1_cromo =
+[
+    [ "Cromo", "classapplication_1_1model_1_1_cromo.html#a49b4d47920713ebcbb3d27db9839b0de", null ],
+    [ "getAnio", "classapplication_1_1model_1_1_cromo.html#ae3bb7f6d9fed036a6b9aa4bbd26f62e7", null ],
+    [ "getEquipo", "classapplication_1_1model_1_1_cromo.html#a746255d5cfc8f2e0cc75b7ec2ee3c933", null ],
+    [ "getEstadistica", "classapplication_1_1model_1_1_cromo.html#a7bedbac018a371af5ed0be8ec14e4c18", null ],
+    [ "getNombre", "classapplication_1_1model_1_1_cromo.html#a2b2ed50683f29f1a214130fe904bedd8", null ],
+    [ "getPosicion", "classapplication_1_1model_1_1_cromo.html#a90b288ebd77d1aed1eb4eef59d1816d1", null ],
+    [ "getPrecio", "classapplication_1_1model_1_1_cromo.html#a0bf5e66b1a3c63ee788b113e6effea6c", null ],
+    [ "getRutaImagen", "classapplication_1_1model_1_1_cromo.html#ae55547f0ec2a496d63805be335123345", null ],
+    [ "getTipoCarta", "classapplication_1_1model_1_1_cromo.html#aafc6f3e38b2fb2a99dd766a8dc856a94", null ],
+    [ "isFavorito", "classapplication_1_1model_1_1_cromo.html#a69b8ddadb2f11947292d55ddf5a0ef8d", null ],
+    [ "isLoTengo", "classapplication_1_1model_1_1_cromo.html#aed4bc5aa872330ef5188c82cd3932008", null ],
+    [ "setAnio", "classapplication_1_1model_1_1_cromo.html#a69931f65ff0686cb649dda4e50bf7c18", null ],
+    [ "setEquipo", "classapplication_1_1model_1_1_cromo.html#a9f5c474900407d74146b9d78a292ccf1", null ],
+    [ "setEstadistica", "classapplication_1_1model_1_1_cromo.html#a68689b1d62325045486a89676474d10a", null ],
+    [ "setFavorito", "classapplication_1_1model_1_1_cromo.html#a146a178e3478bdd02fbf3992f9da53b0", null ],
+    [ "setLoTengo", "classapplication_1_1model_1_1_cromo.html#ae29fe2400828743d40717436fdfdf22d", null ],
+    [ "setNombre", "classapplication_1_1model_1_1_cromo.html#a063606c6a503fd60205e35bd86c309ff", null ],
+    [ "setPosicion", "classapplication_1_1model_1_1_cromo.html#a1d6f15b68a1f73484b57b381cf65855b", null ],
+    [ "setPrecio", "classapplication_1_1model_1_1_cromo.html#ab2d63e742479f14e609924f894e4fb19", null ],
+    [ "setRutaImagen", "classapplication_1_1model_1_1_cromo.html#a7ce7d13e957e105d6584cf81a8273dbc", null ],
+    [ "setTipoCarta", "classapplication_1_1model_1_1_cromo.html#aa700a0bdffed9ac10a8556fd453460a2", null ],
+    [ "toString", "classapplication_1_1model_1_1_cromo.html#a128307cda28e8e092919038fab71151d", null ]
+];

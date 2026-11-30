@@ -1,0 +1,23 @@
+var searchData=
+[
+  ['setanio_0',['setAnio',['../classapplication_1_1model_1_1_coleccion.html#aacb12bf1299252206fc92aaa440eb0f8',1,'application.model.Coleccion.setAnio()'],['../classapplication_1_1model_1_1_cromo.html#a69931f65ff0686cb649dda4e50bf7c18',1,'application.model.Cromo.setAnio()']]],
+  ['setasistencias_1',['setAsistencias',['../classapplication_1_1model_1_1_estadistica.html#a05eed19623b73bfa201ebe5244e47f83',1,'application::model::Estadistica']]],
+  ['setcoleccion_2',['setColeccion',['../classapplication_1_1controller_1_1_estadistica_anyo_control.html#a8f34baf3e7057e3feeeae4c4587f201f',1,'application::controller::EstadisticaAnyoControl']]],
+  ['setcolecciones_3',['setColecciones',['../classapplication_1_1controller_1_1_estadistica_total_control.html#ad6bcb7f54e27c31699060852ebd77c56',1,'application::controller::EstadisticaTotalControl']]],
+  ['setcromo_4',['setCromo',['../classapplication_1_1controller_1_1_cromo_control.html#adb1a05e4a6e69c3d9ccd56971b28436a',1,'application.controller.CromoControl.setCromo()'],['../classapplication_1_1controller_1_1_cromo_control_hover.html#a8a10ee04ab1f62d04d2782ab581fdb03',1,'application.controller.CromoControlHover.setCromo()'],['../classapplication_1_1controller_1_1_estadistica_control.html#a2607e6bac8fe5eb8dee849ef3440c322',1,'application.controller.EstadisticaControl.setCromo()'],['../classapplication_1_1controller_1_1_precio_control.html#a7218cc886a5343e8682495ffc0e3fa36',1,'application.controller.PrecioControl.setCromo()']]],
+  ['setcromos_5',['setCromos',['../classapplication_1_1model_1_1_coleccion.html#ad52eae15bfe548166912004c01253f80',1,'application::model::Coleccion']]],
+  ['setequipo_6',['setEquipo',['../classapplication_1_1model_1_1_cromo.html#a9f5c474900407d74146b9d78a292ccf1',1,'application::model::Cromo']]],
+  ['setestadistica_7',['setEstadistica',['../classapplication_1_1model_1_1_cromo.html#a68689b1d62325045486a89676474d10a',1,'application::model::Cromo']]],
+  ['setfavorito_8',['setFavorito',['../classapplication_1_1model_1_1_cromo.html#a146a178e3478bdd02fbf3992f9da53b0',1,'application::model::Cromo']]],
+  ['setgoles_9',['setGoles',['../classapplication_1_1model_1_1_estadistica.html#a3b055f64d11e4fa2781bf3ad0bd85f6f',1,'application::model::Estadistica']]],
+  ['setimage_10',['setImage',['../classapplication_1_1model_1_1_equipo.html#ac4f209452035183690dfb606f494b241',1,'application::model::Equipo']]],
+  ['setlotengo_11',['setLoTengo',['../classapplication_1_1model_1_1_cromo.html#ae29fe2400828743d40717436fdfdf22d',1,'application::model::Cromo']]],
+  ['setnombre_12',['setNombre',['../classapplication_1_1model_1_1_cromo.html#a063606c6a503fd60205e35bd86c309ff',1,'application.model.Cromo.setNombre()'],['../classapplication_1_1model_1_1_equipo.html#ad7d68e3f9a32b5a0d1d69452ac65830f',1,'application.model.Equipo.setNombre()']]],
+  ['setpartidos_13',['setPartidos',['../classapplication_1_1model_1_1_estadistica.html#af521ee6853f7b4ea0889fba382602eaf',1,'application::model::Estadistica']]],
+  ['setposicion_14',['setPosicion',['../classapplication_1_1model_1_1_cromo.html#a1d6f15b68a1f73484b57b381cf65855b',1,'application::model::Cromo']]],
+  ['setprecio_15',['setPrecio',['../classapplication_1_1model_1_1_cromo.html#ab2d63e742479f14e609924f894e4fb19',1,'application::model::Cromo']]],
+  ['setrutaimagen_16',['setRutaImagen',['../classapplication_1_1model_1_1_cromo.html#a7ce7d13e957e105d6584cf81a8273dbc',1,'application::model::Cromo']]],
+  ['settipocarta_17',['setTipoCarta',['../classapplication_1_1model_1_1_cromo.html#aa700a0bdffed9ac10a8556fd453460a2',1,'application::model::Cromo']]],
+  ['setvaloracion_18',['setValoracion',['../classapplication_1_1model_1_1_estadistica.html#a70f83b4a7b8ab3c98236ec52e5fdbdb3',1,'application::model::Estadistica']]],
+  ['start_19',['start',['../classapplication_1_1_main.html#a4e5ad4e3de8bbd8654120180a94e870d',1,'application::Main']]]
+];

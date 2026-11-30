@@ -1,0 +1,231 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.16.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>gestorcromos: Referencia de la clase application.controller.EstadisticaAnyoControl</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">gestorcromos
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.16.1 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Buscar',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('classapplication_1_1controller_1_1_estadistica_anyo_control.html','','classapplication_1_1controller_1_1_estadistica_anyo_control-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referencia de la clase application.controller.EstadisticaAnyoControl</div></div>
+</div><!--header-->
+<div class="contents">
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
+Métodos públicos</h2></td></tr>
+<tr class="memitem:a178ac9a1ba26510613d61c5e2bc4494c" id="r_a178ac9a1ba26510613d61c5e2bc4494c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a178ac9a1ba26510613d61c5e2bc4494c">initialize</a> ()</td></tr>
+<tr class="memitem:a8f34baf3e7057e3feeeae4c4587f201f" id="r_a8f34baf3e7057e3feeeae4c4587f201f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a8f34baf3e7057e3feeeae4c4587f201f">setColeccion</a> (<a class="el" href="classapplication_1_1model_1_1_coleccion.html">Coleccion</a> coleccion)</td></tr>
+<tr class="memitem:af893747fda50eaab6339151096483393" id="r_af893747fda50eaab6339151096483393"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af893747fda50eaab6339151096483393">repositionLabels</a> ()</td></tr>
+</table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Descripción detallada</h2>
+<div class="textblock"><p>Controlador que gestiona la visualización de estadísticas temporales mediante un gráfico de barras. </p>
+<p>Esta clase se encarga de segmentar la colección de cromos por años, construir las series de datos para el <code><a class="el" href="">javafx.scene.chart.BarChart</a></code> y calcular la representatividad porcentual de cada periodo respecto al total. </p>
+<h2>Lógica de Visualización</h2>
+<ul>
+<li>
+<b>Construcción de Series:</b> Agrupa los cromos por su atributo de año y genera los nodos visuales. </li>
+<li>
+<b>Ajuste de Ejes:</b> Configura dinámicamente el rango del eje Y basado en el volumen máximo de datos. </li>
+<li>
+<b>Etiquetado Dinámico:</b> Implementa lógica para posicionar etiquetas de porcentaje relativas a la altura de cada barra. </li>
+</ul>
+<dl class="section author"><dt>Autor</dt><dd>Quique Alonso </dd></dl>
+<dl class="section version"><dt>Versión</dt><dd>1.0 </dd></dl>
+<dl class="section see"><dt>Ver también</dt><dd><a class="el" href="classapplication_1_1model_1_1_coleccion.html">application.model.Coleccion</a> </dd>
+<dd>
+<a class="el" href="classapplication_1_1controller_1_1_estadistica_control.html">EstadisticaControl</a> </dd></dl>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentación de funciones miembro</h2>
+<a id="a178ac9a1ba26510613d61c5e2bc4494c" name="a178ac9a1ba26510613d61c5e2bc4494c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a178ac9a1ba26510613d61c5e2bc4494c">&#9670;&#160;</a></span>initialize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void application.controller.EstadisticaAnyoControl.initialize </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Configura el estado inicial del controlador y ajusta dinámicamente las dimensiones de la ventana. </p>
+<p>Este método implementa una lógica de redimensionado automático mediante observadores (listeners). Dado que el tamaño de la ventana (<code><a class="el" href="">javafx.stage.Stage</a></code>) no está disponible en el momento exacto de la inicialización, se utiliza <code><a class="el" href="">javafx.application.Platform#runLater</a></code> para esperar a que el gráfico se adjunte a la jerarquía visual. </p>
+<h4>Proceso de Ajuste de Ventana</h4>
+<ul>
+<li>
+<b>Detección de Escena:</b> Monitorea cuando el <code class="JavaDocCode">chart</code> se añade a una <code><a class="el" href="">javafx.scene.Scene</a></code>. </li>
+<li>
+<b>Detección de Stage:</b> Captura la ventana contenedora una vez que la escena es vinculada. </li>
+<li>
+<b>Dimensionamiento:</b> Establece un tamaño base de 700x500 píxeles y define restricciones mínimas (600x400) para evitar roturas en el diseño. </li>
+</ul>
+
+</div>
+</div>
+<a id="af893747fda50eaab6339151096483393" name="af893747fda50eaab6339151096483393"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af893747fda50eaab6339151096483393">&#9670;&#160;</a></span>repositionLabels()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void application.controller.EstadisticaAnyoControl.repositionLabels </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Fuerza el recálculo geométrico y la reubicación de todas las etiquetas de porcentaje. </p>
+<p>Este método es esencial para mantener la integridad visual del componente. Dado que las etiquetas residen en un <code><a class="el" href="">javafx.scene.layout.Pane</a></code> independiente (<code class="JavaDocCode">labelsPane</code>), no se mueven automáticamente con las barras del gráfico. Este método sincroniza ambas capas traduciendo las coordenadas de cada barra al espacio local del panel superior. </p>
+<h4>Escenarios de Uso</h4>
+<ul>
+<li>
+<b>Redimensionado:</b> Cuando el usuario cambia el tamaño de la ventana y el gráfico se expande. </li>
+<li>
+<b>Actualización Manual:</b> Tras cambios en los datos que no disparan automáticamente un layout completo. </li>
+<li>
+<b>Cambios de Vista:</b> Al volver a la pestaña de estadísticas desde otra sección de la aplicación. </li>
+</ul>
+<h4>Implementación Técnica</h4>
+<p>Utiliza <code><a class="el" href="">javafx.application.Platform#runLater</a></code> para asegurar que el cálculo se realice después de que JavaFX haya finalizado el ciclo de layout actual. Recupera las etiquetas mediante la propiedad <code class="JavaDocCode">"pctLabel"</code> almacenada previamente en los nodos de las barras, evitando la necesidad de búsquedas costosas en la jerarquía de nodos. </p>
+
+</div>
+</div>
+<a id="a8f34baf3e7057e3feeeae4c4587f201f" name="a8f34baf3e7057e3feeeae4c4587f201f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8f34baf3e7057e3feeeae4c4587f201f">&#9670;&#160;</a></span>setColeccion()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void application.controller.EstadisticaAnyoControl.setColeccion </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classapplication_1_1model_1_1_coleccion.html">Coleccion</a></td>          <td class="paramname"><span class="paramname"><em>coleccion</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Inyecta la colección de datos y dispara el proceso de renderizado del gráfico. </p>
+<p>Este método actúa como el punto de entrada de datos para el controlador. La operación se delega al hilo de aplicación de JavaFX mediante <code><a class="el" href="">javafx.application.Platform#runLater</a></code> para asegurar que la manipulación de los nodos del gráfico sea segura y no produzca excepciones de concurrencia. </p>
+<h4>Flujo de Ejecución</h4>
+<ul>
+<li>
+<b>Validación:</b> Si el parámetro es <code class="JavaDocCode">null</code>, la operación se aborta silenciosamente para evitar errores de puntero nulo en las gráficas. </li>
+<li>
+<b>Sincronización:</b> Se encola la llamada a <code class="JavaDocCode">populateChart</code> en el ciclo de renderizado de JavaFX. </li>
+</ul>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">coleccion</td><td>Objeto <code><a class="el" href="classapplication_1_1model_1_1_coleccion.html">application.model.Coleccion</a></code> que contiene los cromos necesarios para el cálculo de estadísticas. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section see"><dt>Ver también</dt><dd>#populateChart(Coleccion) </dd></dl>
+
+</div>
+</div>
+<hr/>La documentación de esta clase está generada del siguiente archivo:<ul>
+<li><a class="el" href="_estadistica_anyo_control_8java.html">EstadisticaAnyoControl.java</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespaceapplication.html">application</a></li><li class="navelem"><a href="namespaceapplication_1_1controller.html">controller</a></li><li class="navelem"><a href="classapplication_1_1controller_1_1_estadistica_anyo_control.html">EstadisticaAnyoControl</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.16.1 </li>
+  </ul>
+</div>
+</body>
+</html>
