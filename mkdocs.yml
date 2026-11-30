@@ -65,6 +65,31 @@ nav:
 
 plugins:
   - search
+  # Español (por defecto, en la raíz) e inglés (en /en/): cada página tiene su pagina.en.md.
+  # El selector de idioma sale en la cabecera.
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: es
+          default: true
+          name: Español
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_name: Gestor de Cromos Panini
+          nav_translations:
+            Inicio: Home
+            Guía de uso: User guide
+            Ejemplos: Examples
+            Diagramas: Diagrams
+            Estadísticas: Statistics
+            Instalación: Installation
+            FAQ: FAQ
+            Capturas: Screenshots
   - glightbox
   - git-revision-date-localized:
       fallback_to_build_date: true
